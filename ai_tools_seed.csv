@@ -1,4 +1,5 @@
 domain,name,description,website,category,pricing,logo,source
+github.com/vostride/agent-qa,Agent QA,"AI-assisted browser QA CLI that runs web journeys and captures reviewable evidence. The package is free; configured AI providers may charge for usage. Source-available under FSL-1.1-ALv2, with each release converting to Apache-2.0 after two years.",https://github.com/vostride/agent-qa,Developer Tools,Free,https://github.com/vostride.png,manual
 futurepedia.io,"Find The Best AI Tools & Software, Futurepedia.io","Futurepedia is a free site to help you find the best AI tools and software to make your work and life more efficient and productive. Updated daily, join millions of followers of our website, newsletter, and YouTube.",https://futurepedia.io/,,,https://futurepedia.io/favicon.ico,futurepedia
 tiktok.com,AI Resources - Boost Your Knowledge & Understanding,,https://tiktok.com/,,,,futurepedia
 nvidia.com,World Leader in AI Computing,"NVIDIA invents the GPU and drives advances in AI, HPC, gaming, creative design, autonomous vehicles, and robotics.",https://nvidia.com/,Gpu,,https://nvidia.com/favicon.ico,futurepedia
